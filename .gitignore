@@ -1,0 +1,20 @@
+# Compiled python binaries
+__pycache__/
+*.pyc
+
+# Local OS files
+.DS_Store
+
+# Large datasets and splits
+data/
+splits/
+vectors/
+
+# Model binaries and large outputs
+models/**/*.pt
+models/**/*.pkl
+models/**/*.txt
+models/**/*.png
+
+# Keep evaluation results summaries if desired, but exclude large models
+!models/evaluation_results.txt
